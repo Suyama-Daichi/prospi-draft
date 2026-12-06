@@ -18,6 +18,7 @@
 - `template.html`：ページ本体。`/*DATA*/[]` にデータ、`{{DATA_VER}}` にバージョンが入る。
 - `build.py`：`data.csv` と `data_version.txt` を埋め込んで `index.html` を作る。
 - `index.html`：生成物。そのままブラウザで開ける。
+- `ogp.png`：SNS でリンクを貼ったときに出る画像（1200×630）。
 - `sync_roster.py`：収録選手の同期（下記）。テストは `python3 -m unittest test_sync_roster`。
 
 ## ビルド
@@ -38,7 +39,7 @@ https://prospi-draft.d0nchan.com/ で公開している。`*.workers.dev` の ht
 
 配信の設定は `wrangler.jsonc`。`main` 以外のブランチは Cloudflare がプレビューとして公開し、その設定が `previews`（空でよい）。`previews` が無いと、`main` 以外のブランチのビルドが失敗する。
 
-`.assetsignore` で `index.html` 以外を配信しないようにしている。コード・`data.csv`・README・`.github` などは公開されない。ほかのファイルも公開したいときは、`.assetsignore` に `!ファイル名` を足す。
+`.assetsignore` で `index.html` と `ogp.png` 以外を配信しないようにしている。コード・`data.csv`・README・`.github` などは公開されない。ほかのファイルも公開したいときは、`.assetsignore` に `!ファイル名` を足す。
 
 ## アクセス解析
 

@@ -1,3 +1,4 @@
-# 公開するのは index.html だけ（コード・data.csv・README などは配信しない）
+# 公開するのは index.html と ogp.png だけ（コード・data.csv・README などは配信しない）
 *
 !index.html
+!ogp.png
