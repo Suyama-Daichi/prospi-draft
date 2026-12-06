@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=block" rel="stylesheet">
+<style>
+:root { --paper:#f3f5f1; --card:#fff; --ink:#1b2742; --muted:#5c6880; --rule:#c3cedd; --accent:#c8322b;
+  --c-npb:#24447a; --c-wbc:#c8322b; --c-jpn:#6b3fa0; --c-ob:#8a5a2b; --c-ws:#b8860b; }
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { width: 1200px; height: 630px; background: var(--paper); color: var(--ink); font-family: "Zen Kaku Gothic New", sans-serif;
+  display: grid; grid-template-columns: 1fr 360px; gap: 48px; padding: 64px 72px; align-items: center; overflow: hidden; }
+.en { font-size: 20px; font-weight: 700; color: var(--accent); letter-spacing: .12em; margin: 0 0 18px; }
+h1 { font-family: "Dela Gothic One", sans-serif; font-weight: 400; font-size: 66px; line-height: 1.15; margin: 0; letter-spacing: .02em; }
+.sub { font-size: 30px; font-weight: 900; margin: 28px 0 0; line-height: 1.45; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 30px; }
+.chip { border: 2px solid var(--c); color: var(--c); border-radius: 999px; padding: 4px 12px; font-size: 17px; font-weight: 700; background: var(--card); }
+.card { background: var(--card); border: 2.5px solid var(--ink); border-radius: 8px; box-shadow: 6px 6px 0 var(--rule); padding: 22px 26px; }
+.head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2.5px solid var(--ink); padding-bottom: 10px; }
+.head b { font-family: "Dela Gothic One", sans-serif; font-weight: 400; font-size: 30px; }
+.head span { font-size: 22px; font-weight: 700; color: var(--accent); }
+.row { display: grid; grid-template-columns: 56px 40px 1fr; align-items: center; gap: 10px; height: 41px; border-bottom: 1.5px solid var(--rule); font-size: 21px; font-weight: 700; }
+.row .no { color: var(--muted); }
+.row .pos { color: var(--accent); }
+.row i { display: block; height: 10px; border-radius: 5px; background: var(--rule); }
+</style>
+</head>
+<body>
+<div>
+  <p class="en">PROFESSIONAL BASEBALL SPIRITS 2026</p>
+  <h1>プロスピ2026<br>ランダムドラフト</h1>
+  <p class="sub">ルーレットで1人ずつ指名して、<br>17人の野球チームを作ろう</p>
+  <div class="chips">
+    <span class="chip" style="--c:var(--c-npb)">12球団</span>
+    <span class="chip" style="--c:var(--c-wbc)">WBC2026代表</span>
+    <span class="chip" style="--c:var(--c-jpn)">歴代日本代表</span>
+    <span class="chip" style="--c:var(--c-ob)">OB</span>
+    <span class="chip" style="--c:var(--c-ws)">WORLD STAR</span>
+  </div>
+</div>
+<div class="card">
+  <div class="head"><b>マイチーム</b><span>17/17</span></div>
+  <div class="row"><span class="no">1番</span><span class="pos">中</span><i style="width:78%"></i></div>
+  <div class="row"><span class="no">2番</span><span class="pos">二</span><i style="width:64%"></i></div>
+  <div class="row"><span class="no">3番</span><span class="pos">右</span><i style="width:86%"></i></div>
+  <div class="row"><span class="no">4番</span><span class="pos">一</span><i style="width:70%"></i></div>
+  <div class="row"><span class="no">5番</span><span class="pos">三</span><i style="width:58%"></i></div>
+  <div class="row"><span class="no">6番</span><span class="pos">左</span><i style="width:82%"></i></div>
+  <div class="row"><span class="no">7番</span><span class="pos">捕</span><i style="width:66%"></i></div>
+  <div class="row"><span class="no">8番</span><span class="pos">遊</span><i style="width:74%"></i></div>
+  <div class="row" style="border-bottom:0"><span class="no">9番</span><span class="pos">指</span><i style="width:60%"></i></div>
+</div>
+</body>
+</html>

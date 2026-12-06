@@ -18,7 +18,11 @@
 - `template.html`：ページ本体。`/*DATA*/[]` にデータ、`{{DATA_VER}}` にバージョンが入る。
 - `build.py`：`data.csv` と `data_version.txt` を埋め込んで `index.html` を作る。
 - `index.html`：生成物。そのままブラウザで開ける。
-- `ogp.png`：SNS でリンクを貼ったときに出る画像（1200×630）。
+- `ogp.png`：SNS でリンクを貼ったときに出る画像（1200×630）。元は `ogp.html`（配信しない）で、作り直すときは次を実行する。
+
+  ```sh
+  "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --hide-scrollbars --force-device-scale-factor=1 --window-size=1200,630 --virtual-time-budget=8000 --screenshot=ogp.png "file://$PWD/ogp.html"
+  ```
 - `sync_roster.py`：収録選手の同期（下記）。テストは `python3 -m unittest test_sync_roster`。
 
 ## ビルド
